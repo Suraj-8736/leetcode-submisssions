@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0957-prison-cells-after-n-days](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0957-prison-cells-after-n-days) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/2256-minimum-average-difference) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Hash Table
 |  |
 | ------- |
@@ -217,4 +219,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/2295-replace-elements-in-an-array) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
