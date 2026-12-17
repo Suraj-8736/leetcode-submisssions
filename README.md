@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -232,4 +233,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/1992-find-all-groups-of-farmland) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
