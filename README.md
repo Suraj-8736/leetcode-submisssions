@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0050-powx-n) |
+| [0319-bulb-switcher](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0319-bulb-switcher) |
 | [0957-prison-cells-after-n-days](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0957-prison-cells-after-n-days) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -263,4 +264,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
