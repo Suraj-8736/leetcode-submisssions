@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0032-longest-valid-parentheses) |
+| [0301-remove-invalid-parentheses](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0301-remove-invalid-parentheses) |
 | [0856-score-of-parentheses](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1844-replace-all-digits-with-characters](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/1844-replace-all-digits-with-characters) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0301-remove-invalid-parentheses](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0301-remove-invalid-parentheses) |
 | [1992-find-all-groups-of-farmland](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/1992-find-all-groups-of-farmland) |
 ## Enumeration
 |  |
@@ -294,4 +296,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Backtracking
+|  |
+| ------- |
+| [0301-remove-invalid-parentheses](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0301-remove-invalid-parentheses) |
 <!---LeetCode Topics End-->
