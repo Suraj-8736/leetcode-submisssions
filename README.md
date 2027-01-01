@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0278-first-bad-version) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Divide and Conquer
 |  |
@@ -300,4 +301,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0301-remove-invalid-parentheses) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Suraj-8736/leetcode-submisssions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
